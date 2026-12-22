@@ -1,0 +1,76 @@
+---
+layout: base/base
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+<div class="lab-home">
+  <div class="home-intro">
+    <div>
+      {{ page.intro | markdownify }}
+      <div class="home-actions">
+        <a href="#join">Join the lab</a>
+        <a href="#active-projects">Explore projects</a>
+      </div>
+    </div>
+    <img src="{{ '/assets/images/home_page_image.png' | relative_url }}" alt="" width="774" height="727">
+  </div>
+
+  {% assign sorted_projects = site.projects | where_exp: "item", "item.active" | sort: "order" %}
+  <section aria-labelledby="active-projects">
+    <h2 id="active-projects" tabindex="-1">
+      <a class="section-header-link" href="{{ '/projects/' | relative_url }}">Active Projects <span aria-hidden="true">→</span></a>
+    </h2>
+    {% if site.max_projects_home > 0 and sorted_projects.size > 0 %}
+    <div class="row cards">
+      {% for project in sorted_projects limit:site.max_projects_home %}
+      <div class="col-md-6 col-lg-4 mb-4">
+        {% comment %}One named link for the image and title. Keep the news link separate.{% endcomment %}
+        <div class="card project-card h-100">
+          <a href="{{ project.url | relative_url }}">
+            {% if project.card_image %}
+            <img class="card-img-top project-top" src="{{ project.card_image | relative_url }}" alt="">
+            {% else %}
+            <div class="card-img-top project-top projects-linear-gradient" aria-hidden="true">
+              <h3>{{ project.card_title | default: project.title }}</h3>
+            </div>
+            {% endif %}
+            <h3 class="h5 card-title">{{ project.title }}</h3>
+          </a>
+          <div class="card-body position-relative pt-0">
+            {{ project.description | default: project.excerpt | strip_html | truncatewords: site.max_words_card_short | markdownify }}
+            {% assign collection_name = 'projects' %}
+            {% assign item_type = 'project' %}
+            {% assign slug = project.id | split: '/' | last %}
+            {% include base/recent-news-link.html %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+
+  {% include lists/posts.html %}
+  <div class="home-details">
+    <section class="home-join" aria-labelledby="join">
+      <h2 id="join" tabindex="-1">Join the lab</h2>
+      <div class="join-copy">{{ content }}</div>
+    </section>
+
+    {% if is_news and site.max_posts_home > 0 %}
+    <section class="home-news" aria-labelledby="home-news">
+      <h2 id="home-news">
+        <a class="section-header-link" href="{{ '/newsfeed/' | relative_url }}">Recent News <span aria-hidden="true">→</span></a>
+      </h2>
+      {% for post in filtered limit:site.max_posts_home %}
+        {% include cards/post-card.html %}
+      {% endfor %}
+    </section>
+    {% endif %}
+  </div>
+
+  <section class="home-expectations" aria-labelledby="expectations">
+    <h2 id="expectations">My expectations for PhD students:</h2>
+    {{ page.expectations | markdownify }}
+  </section>
+</div>

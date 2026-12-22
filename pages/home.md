@@ -20,6 +20,8 @@ We look forward to working with **self-motivated** and **proactive** students!
 
 We have <strong class="opening">1 fully funded PhD position</strong> open in Spring/Fall 2027 on *Physical AI, Control, PINN, Machine Learning for Scientific Discovery*. Students with a background in math, physics, and engineering are highly encouraged to apply for the PhD program in [<u>UD CIS</u>](https://www.cis.udel.edu/academics/graduate-programs/phd-in-computer-science/). A background in numerical solution and analysis for differential equations or reinforcement learning is preferred.
 
-**Prospective students**:
+**Prospective PhD students:** If you are interested in pursuing a PhD in my group, please complete the [<u>PhD interest form</u>](https://docs.google.com/forms/d/1Fl9yJ6ZAW2gkUNipegfoZ5y_XlvjqkZk-AM2V4wodsc) and [<u>send me a brief email</u>](mailto:{{ site.email }}) without attachments. Please also mention my name in your formal PhD application (statement of purpose or personal statement).
 
-If you would like to join our group in any capacity, please fill out [<u>this form</u>](https://docs.google.com/forms/d/1Fl9yJ6ZAW2gkUNipegfoZ5y_XlvjqkZk-AM2V4wodsc) and then send me a short email note without any documents. In addition, if you want to join us as a PhD student, please also mention my name in your application (statement of purpose, personal statement).
+**Application timeline:** I typically review the first round of submissions and send research assignments to all applicants before Thanksgiving. Applicants will have approximately **one week** to complete the assignment, after which shortlisted candidates will be notified by email. Additional applications may be considered in the spring if positions remain available.
+
+**Undergraduate, master's, and other prospective researchers:** Please [<u>email me directly</u>](mailto:{{ site.email }}) to discuss potential research opportunities. You do not need to complete the form.

@@ -117,6 +117,16 @@
     - project=project1
 
 #-------------------------------------------------------------------------------------
+# collaborators
+#-------------------------------------------------------------------------------------
+- id: Jean_Philippe_Laurenceau
+  name: Jean-Philippe Laurenceau
+  role: Unidel A. Gilchrist Sparks III Chair in the Social Sciences and Professor of Psychological and Brain Sciences
+  # Photo: https://www.udel.edu/udaily/2020/may/fear-recurrence-breast-cancer-impact-patient-spouse-partner/
+  image: assets/images/people/Jean_Philippe_Laurenceau.jpg
+  status: collaborator
+
+#-------------------------------------------------------------------------------------
 # past group members
 #-------------------------------------------------------------------------------------
 
